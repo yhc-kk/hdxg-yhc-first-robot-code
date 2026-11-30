@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main()
+{
+    double x , y;
+    srand(time(0));
+    x = rand();
+    y = rand();
+    printf("%lf + %lf = %lf\n" , x , y , x + y);
+    printf("%lf - %lf = %lf\n" , x , y , x - y);
+    printf("%lf * %lf = %lf\n" , x , y , x * y);
+    printf("%lf / %lf = %lf\n" , x , y , x / y);
+}
