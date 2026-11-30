@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <stdlib.h> 
+
+int main()
+{
+    int h1, m1;
+    int h2, m2;
+    int t1, t2, t;
+
+    scanf("%d %d", &h1, &m1);
+    scanf("%d %d", &h2, &m2);
+
+    t1 = h1 * 60 + m1;
+    t2 = h2 * 60 + m2;
+    
+    t = t1 - t2; 
+    if (t < 0) {
+        t = -t; 
+    }
+    int hour = t / 60;
+    int minute = t % 60; 
+    printf("Time difference: %d hours %d minutes\n", hour, minute);
+
+    return 0;
+}
