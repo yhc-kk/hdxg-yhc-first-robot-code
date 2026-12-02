@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main()
+{
+    int m , n;
+    scanf("%d %d",&m,&n);
+    int sum = 0;
+    for(int i = 0; i <=36 m; i++)
+    {
+        if(m % i ==0)
+        {
+            for(int j = 0; j <= n; j++)
+            {
+                if(n % j == 0 && i == j)
+                {
+                    sum =  i;
+                }
+            }
+        }
+        
+    }
+    printf("%d",sum);
+
+}
