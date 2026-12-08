@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <assert.h>//提供 assert 宏，用于断言检查。
+
+size_t my_first_strlen(const char* string)//指向字符串的指针，const 表示不能通过该指针修改字符串内容
+{
+    assert(string);//断言 string 不为空指针,等同于assert(string != NULL);
+    int count = 0;
+    while(*string != '\0')
+    {
+        string++;//指针向后移动一个字符
+        count++;
+    }
+    return count;
+}
+int main()
+{
+    char arr[10] = "abcdef";
+    int ret = my_first_strlen(arr);
+    printf("%d\n" , ret);
+    return 0;
+}
