@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <assert.h>
+
+size_t my_third_strlen(const char* str)
+{
+    assert(str != NULL);
+    const char* start = str;//保存字符串起始地址。因为后面 str 会向后移动，需要一个指针记住开头的位置
+    while(*str != '\0')
+    {
+        str++;
+    }
+    return str - start;//返回两个指针之间的差值,两个指针都指向同一个字符数组 arr 内部，因此相减是合法的
+}
+int main()
+{
+    char arr[10] = "abcdef";
+    int ret = my_third_strlen(arr);
+    printf("%d\n" , ret);
+    return 0;
+}
