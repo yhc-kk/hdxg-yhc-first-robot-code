@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+void average(int a , int b)
+{
+    return a + (b - a) / 2;
+}
+
+int main()
+{
+    int a , b;
+    scanf("%d %d" , &a , &b);
+    int end;
+    end = average(a , b);
+    printf("%d\n" , end);
+    return 0;
+}
