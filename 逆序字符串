@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <string.h>
+
+void reverse(char* arr)
+{
+    int ret = strlen(arr);
+    char* left = arr;// 等价于 char* left = &arr[0];左指针指向第一个字符
+    char* right = arr + ret -1;//指针指向最后一个字符（因为strlen返回长度，不包括'\0'，所以最后一个字符索引是ret-1）
+    while(left < right)
+    {
+        char tmp = *left;
+        *left = *right;
+        *right = tmp;
+        left++;
+        right--;
+    }
+}
+int main()
+{
+    char arr[31] = {0};
+    scanf("%[^\n]" , arr);
+    reverse(arr);
+    printf("%s\n" , arr);
+    return 0;
+}
